@@ -1,4 +1,5 @@
 #!/bin/sh
-# nothing creates the file this job used to wait for, so there is nothing to wait on
-echo "cache warm-up: nothing to wait for"
+# waits for a file that nothing ever creates
+echo "waiting for the cache to warm up"
+sleep 300
 echo "done"
